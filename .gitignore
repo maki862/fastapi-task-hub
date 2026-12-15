@@ -1,0 +1,22 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+
+# Virtual environments
+.venv
+
+# PyCharm 本地配置
+.idea/
+
+# 环境变量与密钥（严禁上传）
+.env
+.env.*
+
+# 本地测试数据库与测试缓存
+*.db
+*.sqlite3
+.pytest_cache/
